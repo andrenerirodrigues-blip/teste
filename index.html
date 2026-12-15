@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Torque Autopeças</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Torque <span>Autopeças</span></h1>
+        <nav>
+            <a href="index.html">Início</a>
+            <a href="carrinho.html">Carrinho</a>
+            <a href="cadastro.html">Cadastro de produtos</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="banner">
+            <h2>A peça certa para o seu carro</h2>
+            <p>Freios, filtros, elétrica e acessórios com garantia e entrega rápida.</p>
+        </section>
+
+        <h2>Nossos produtos</h2>
+        <div id="produtos" class="produtos"></div>
+    </main>
+
+    <footer>
+        <p>© 2026 Torque Autopeças</p>
+    </footer>
+
+    <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore-compat.js"></script>
+    <script src="firebase-config.js"></script>
+    <script src="catalogo.js"></script>
+</body>
+</html>
